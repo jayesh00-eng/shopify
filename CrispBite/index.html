@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the delicious menu at CrispBite.">
+  <title>CrispBite | Explore Our Menu</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header class="site-header" id="home">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="CrispBite home">
+        <span class="brand-mark" aria-hidden="true">♨</span>
+        <span class="brand-copy"><strong>Crisp<span>Bite</span></strong><small>Good Food, Good Mood!</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="search-link" href="#menu" aria-label="Go to menu"><span>⌕</span> Search food...</a>
+        <a class="cart-link" href="#menu" aria-label="Shopping cart">🛒<span class="cart-count">0</span></a>
+        <a class="signup-button" href="#contact">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Menu banner -->
+    <section class="menu-banner" aria-labelledby="page-title">
+      <div class="banner-inner">
+        <p class="breadcrumb"><a href="#home">Home</a><span>/</span>Menu</p>
+        <p class="eyebrow">FRESH • TASTY • MADE WITH LOVE</p>
+        <h1 id="page-title">Explore our <span>menu</span></h1>
+        <p class="banner-description">Delicious food, made with love!</p>
+      </div>
+      <div class="banner-decoration" aria-hidden="true">🍕</div>
+    </section>
+
+    <!-- Filters and product listing -->
+    <section class="menu-layout" id="menu" aria-label="Food menu">
+      <aside class="filter-panel" aria-labelledby="filter-heading">
+        <div class="filter-title"><span aria-hidden="true">☷</span><h2 id="filter-heading">Filter By</h2></div>
+
+        <fieldset class="filter-group">
+          <legend><span aria-hidden="true">▦</span> Categories</legend>
+          <label class="check-option"><input type="checkbox"> Burger</label>
+          <label class="check-option"><input type="checkbox"> Pizza</label>
+          <label class="check-option"><input type="checkbox"> Sandwich</label>
+          <label class="check-option"><input type="checkbox"> Pasta</label>
+          <label class="check-option"><input type="checkbox"> Salad</label>
+          <label class="check-option"><input type="checkbox"> Dessert</label>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend><span aria-hidden="true">₹</span> Price Range</legend>
+          <div class="price-track" aria-hidden="true"><span></span></div>
+          <div class="price-values"><span>₹50</span><span>₹800</span></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend><span aria-hidden="true">★</span> Customer Rating</legend>
+          <label class="check-option"><input type="checkbox"><span class="stars">★★★★★</span> 4 Star &amp; Above</label>
+          <label class="check-option"><input type="checkbox"><span class="stars">★★★★</span> 3 Star &amp; Above</label>
+          <label class="check-option"><input type="checkbox"><span class="stars">★★★</span> 2 Star &amp; Above</label>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend><span aria-hidden="true">◈</span> Dietary Options</legend>
+          <label class="check-option"><input type="checkbox"> Vegetarian</label>
+          <label class="check-option"><input type="checkbox"> Non-Vegetarian</label>
+        </fieldset>
+
+        <a class="clear-button" href="#menu">♲ &nbsp;Clear Filters</a>
+      </aside>
+
+      <div class="products-area">
+        <div class="sorting-bar">
+          <p>Showing <strong>8</strong> products</p>
+          <label class="sort-control">Sort by:
+            <select aria-label="Sort products">
+              <option>Popularity</option>
+              <option>Price low to high</option>
+              <option>Price high to low</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Classic cheeseburger with lettuce and tomato"><span class="badge badge-red">Bestseller</span></div>
+            <div class="product-info"><h3>Classic Burger</h3><p>Juicy burger with fresh veggies.</p><div class="rating"><span>★</span> 4.5 <small>(1.2k)</small></div><div class="product-bottom"><strong>₹129</strong><a class="add-button" href="#contact" aria-label="Add Classic Burger">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Freshly baked Margherita pizza"><span class="badge badge-green">Popular</span></div>
+            <div class="product-info"><h3>Margherita Pizza</h3><p>Cheese &amp; tomato delight.</p><div class="rating"><span>★</span> 4.6 <small>(980)</small></div><div class="product-bottom"><strong>₹249</strong><a class="add-button" href="#contact" aria-label="Add Margherita Pizza">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Toasted club sandwich"><span class="badge badge-blue">New</span></div>
+            <div class="product-info"><h3>Club Sandwich</h3><p>Fresh and healthy sandwich.</p><div class="rating"><span>★</span> 4.5 <small>(750)</small></div><div class="product-bottom"><strong>₹149</strong><a class="add-button" href="#contact" aria-label="Add Club Sandwich">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Creamy pasta Alfredo"><span class="badge badge-orange">Chef's pick</span></div>
+            <div class="product-info"><h3>Pasta Alfredo</h3><p>Creamy white sauce pasta.</p><div class="rating"><span>★</span> 4.5 <small>(620)</small></div><div class="product-bottom"><strong>₹199</strong><a class="add-button" href="#contact" aria-label="Add Pasta Alfredo">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Fresh green salad with vegetables"><span class="badge badge-green">Healthy</span></div>
+            <div class="product-info"><h3>Green Salad</h3><p>Fresh salad with vegetables.</p><div class="rating"><span>★</span> 4.3 <small>(480)</small></div><div class="product-bottom"><strong>₹99</strong><a class="add-button" href="#contact" aria-label="Add Green Salad">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Golden crispy French fries"><span class="badge badge-orange">Spicy</span></div>
+            <div class="product-info"><h3>French Fries</h3><p>Crispy and golden fries.</p><div class="rating"><span>★</span> 4.4 <small>(730)</small></div><div class="product-bottom"><strong>₹119</strong><a class="add-button" href="#contact" aria-label="Add French Fries">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Vegetable paneer wrap"><span class="badge badge-purple">Special</span></div>
+            <div class="product-info"><h3>Paneer Wrap</h3><p>Healthy and tasty wrap.</p><div class="rating"><span>★</span> 4.6 <small>(690)</small></div><div class="product-bottom"><strong>₹179</strong><a class="add-button" href="#contact" aria-label="Add Paneer Wrap">+</a></div></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Rich chocolate cake slice"><span class="badge badge-pink">Dessert</span></div>
+            <div class="product-info"><h3>Chocolate Cake</h3><p>Rich and delicious cake.</p><div class="rating"><span>★</span> 4.7 <small>(850)</small></div><div class="product-bottom"><strong>₹149</strong><a class="add-button" href="#contact" aria-label="Add Chocolate Cake">+</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="about">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#home"><span class="brand-mark" aria-hidden="true">♨</span><span class="brand-copy"><strong>CrispBite</strong><small>Good Food, Good Mood!</small></span></a>
+        <p>Order delicious food online and make your day tastier!</p>
+        <div class="social-links" aria-label="Social links"><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="YouTube">▶</a></div>
+      </div>
+      <div class="footer-column"><h2>Explore</h2><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About Us</a><a href="#contact">Contact</a></div>
+      <div class="footer-column"><h2>Information</h2><a href="#contact">Privacy Policy</a><a href="#contact">Terms &amp; Conditions</a><a href="#contact">Refund Policy</a><a href="#contact">FAQ</a></div>
+      <div class="footer-column contact-column" id="contact"><h2>Contact Us</h2><p>☎ &nbsp;+91 98765 43210</p><p>✉ &nbsp;hello@crispbite.com</p><p>⌖ &nbsp;Surat, Gujarat, India</p></div>
+    </div>
+    <div class="copyright">© 2025 CrispBite. All rights reserved.</div>
+  </footer>
+</body>
+</html>
